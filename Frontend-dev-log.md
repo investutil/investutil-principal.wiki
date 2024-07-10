@@ -25,3 +25,12 @@ We suggest that you begin by typing:
   npm start
     
 ```
+```Bash
+add Repo github as remote
+git remote add origin https://github.com/investutil/investutil-front-public.git
+git branch --set-upstream-to=origin/main main
+git pull
+git add .
+git commit -m "Init commit"
+git push
+```
