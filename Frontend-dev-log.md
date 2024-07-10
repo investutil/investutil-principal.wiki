@@ -31,6 +31,7 @@ git remote add origin https://github.com/investutil/investutil-front-public.git
 git branch --set-upstream-to=origin/main main
 git pull
 git add .
-git commit -m "Init commit"
+git commit -m "Initial commit"
+
 git push
 ```
