@@ -29,6 +29,7 @@ We suggest that you begin by typing:
 add Repo github as remote
 git remote add origin https://github.com/investutil/investutil-front-public.git
 git branch --set-upstream-to=origin/main main
+git config pull.rebase true
 git pull
 git add .
 git commit -m "Initial commit"
