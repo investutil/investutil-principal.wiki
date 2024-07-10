@@ -1,2 +1,27 @@
 Create project:
-npx create-react-app investutil-front-public --template typescript
+```Bash
+npx create-react-app my-app --template typescript
+
+# or
+
+yarn create react-app my-app --template typescript
+
+  npm start
+    Starts the development server.
+
+  npm run build
+    Bundles the app into static files for production.
+
+  npm test
+    Starts the test runner.
+
+  npm run eject
+    Removes this tool and copies build dependencies, configuration files
+    and scripts into the app directory. If you do this, you can’t go back!
+
+We suggest that you begin by typing:
+
+  cd investutil-front-public
+  npm start
+    
+```
