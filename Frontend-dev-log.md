@@ -36,6 +36,11 @@ git commit -m "Initial commit"
 
 git push
 ```
+```
+npm install react-router-dom
+```
+
+
 ## Install Tailwind CSS
 ```Bash
 npm install -D tailwindcss postcss autoprefixer
