@@ -36,3 +36,9 @@ git commit -m "Initial commit"
 
 git push
 ```
+## Install Tailwind CSS
+```Bash
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+```
