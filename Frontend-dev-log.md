@@ -59,6 +59,7 @@ module.exports = {
 ```
 
 ### Modify src/index.css
+
 ````css
 @tailwind base;
 @tailwind components;
