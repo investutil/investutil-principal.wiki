@@ -40,6 +40,28 @@ git push
 ```Bash
 npm install -D tailwindcss postcss autoprefixer
 npx tailwindcss init -p
-# then config this tailwind.config.js file
+
 
 ```
+### then config this tailwind.config.js file
+```javascript
+module.exports = {
+  purge: ['./src/**/*.{js,jsx,ts,tsx}', './public/index.html'],
+  darkMode: false, // or 'media' or 'class'
+  theme: {
+    extend: {},
+  },
+  variants: {
+    extend: {},
+  },
+  plugins: [],
+}
+```
+
+### Modify src/index.css
+````css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
