@@ -65,14 +65,15 @@ module.exports = {
 
 ### Modify src/index.css
 
-````css
+```css
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 ```
 
-````bash
+```bash
 npm install @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/react-fontawesome
+npm install --save-dev @babel/plugin-transform-private-property-in-object
 ```
 
 
