@@ -40,5 +40,6 @@ git push
 ```Bash
 npm install -D tailwindcss postcss autoprefixer
 npx tailwindcss init -p
+# then config this tailwind.config.js file
 
 ```
