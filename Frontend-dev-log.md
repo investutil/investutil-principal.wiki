@@ -71,3 +71,8 @@ module.exports = {
 @tailwind utilities;
 ```
 
+````bash
+npm install @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/react-fontawesome
+```
+
+
